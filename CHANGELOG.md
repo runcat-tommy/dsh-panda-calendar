@@ -4,6 +4,18 @@ All notable changes to **dsh-panda-calendar** are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-23
+
+### 发布
+
+- npm: `dsh-panda-calendar@2.0.0`
+- GitHub: https://github.com/runcat-tommy/dsh-panda-calendar
+
+### Changed
+- **迁移到 DeepSeek Harness 0.3**：新增 `engines.dsh: ^0.3.0-rc.4`，并同步四个客户端宿主 peer 的范围。
+- 客户端产物在 DSH 0.3.0-rc.4 的 React 19 运行时下验证；修正页脚插件版本常量未跟随 `package.json` 的旧问题（现为 `2.0.0`）。
+- README 中英文的支持范围改为 DSH `0.3.0-rc.4` 或更新版本。2.0.0 不再声明兼容 0.1.x / 0.2.x。
+
 ## [1.2.5] - 2026-10-16
 
 ### Fixed

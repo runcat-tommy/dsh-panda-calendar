@@ -13,7 +13,7 @@ A **token-free calendar & weather plugin** for DeepSeek Harness Web. Adds a **"P
 - Public holidays: free public feed [holiday-cn](https://github.com/imldres/holiday-cn) (MIT, based on State Council announcements) with built-in **2025/2026 snapshots** plus rule-based fallback
 - Weather / geolocation: Open-Meteo (current + 3-day), BigDataCloud reverse geocoding, ip-api.com fallback — all free, no sign-up, no API key
 - Pure front-end (no backend); state stays local
-- Requires a `dsh web` build that supports client plugins (same mechanism as dsh-chinese-poetry)
+- Requires DeepSeek Harness **0.3.0-rc.4 or newer** (`engines.dsh: ^0.3.0-rc.4`; verified on 0.3.0-rc.4)
 
 ## Features
 

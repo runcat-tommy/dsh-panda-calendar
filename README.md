@@ -13,7 +13,7 @@ DeepSeek Harness Web 的**免 token 日历与天气插件**：在会话页头新
 - 法定节假日：免费公共数据源 [holiday-cn](https://github.com/imldres/holiday-cn)（MIT，依据国务院公告），带 **2025 / 2026 内置快照**与规则兜底
 - 天气 / 定位：Open-Meteo（实时 + 3 天预报）、BigDataCloud 逆地理编码、ip-api.com 兜底——全部免费、无需注册、无 API Key
 - 纯前端实现（无后端）；收藏与状态均本地保存
-- 要求：`dsh web` 支持 client-plugin 的版本（与 dsh-chinese-poetry 同机制）
+- 要求：DeepSeek Harness **0.3.0-rc.4 或更新版本**（`engines.dsh: ^0.3.0-rc.4`；已在 0.3.0-rc.4 上实测）
 
 ## 功能
 
